@@ -2,6 +2,8 @@
 
 def sum_two_numbers(a, b):
     return a + b
+def sum_two_numbers(a, b):
+    return a + b
 
 def parse_number(s):
     try:
